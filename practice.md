@@ -6,3 +6,4 @@
 * waka time 可以统计 coding time
 * webpack自带uglifyjs压缩es6+会报错，解决单独使用uglifyjs-webpack-plugin去压缩；
 * VScode 在线编辑器：https://stackblitz.com/
+* [多页面打包](https://github.com/bailicangdu/vue2-elm https://github.com/bluefox1688/vue-cli-multi-page)
