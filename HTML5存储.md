@@ -33,6 +33,14 @@ IndexedDB 几乎所有的操作都采用 command —> request —> result 的方
 * IDBTransaction.READ_WRITE(可读可写)         
 * IDBTransaction.CHANGE(版本升级)
 
+### 流程
+* 由于 IndexedDB 是浏览器中的全局变量，不同浏览器提供不同的前缀名，一般在 IndexedDB 前加内核名，IE 中是 msIndexedDB，Chrome 中是 
+ webkitIndexedDB，Firefox 是 mozIndexedDB。IndexedDB 2种状态 onerror（）在文档或图像加载过程中发生错误时被触发。在装载文档或图像的过程中如果发生了错误，就会调用该事件句柄。onsuccess( )成功回调函数内获取DB对象，可来操作数据库。
+* 创建数据库，首先通过indexedDB.open()的方法打开数据库，通过异步调用，如果失败就把原因打印出来，成功后吧数据库储存到名为 myDB 的数据库中。关闭和删除数据库，关闭数据库用 close（）的方法，删除用 deletDatabase() 的方法。
+* 创建存储空间，user对象是 Javascript 中常见的对象，creatObjectStore() 是创建储存空间的一个方法。 keyPath 是空间保存对象中的一个属性，所以id必须是全局唯一，这点就有点像关系数据库中的主键，数据库通过主键来检索。
+* 保存对象，transaction（）方法是创建事务，调用 user 中的数据，方便调用。 objectStore（）方法通过传入储存空间的名称，从而能访问它下一级的内容。
+
+html
 ```
 <div class="add-contact">
     <h2>添加联系人</h2>
