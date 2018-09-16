@@ -9,6 +9,9 @@
 * [node](https://github.com/xinyuejun/blog/wiki/node%E5%A4%84%E7%90%86)
 * [日期时区处理](https://github.com/xinyuejun/blog/wiki/%E5%89%8D%E7%AB%AF%E6%97%A5%E6%9C%9F%E5%92%8C%E6%97%B6%E5%8C%BA%E5%A4%84%E7%90%86)
 
+### Linux
+[常用操作](https://github.com/xinyuejun/blog/wiki/Linux-%E5%B8%B8%E7%94%A8%E6%93%8D%E4%BD%9C)
+
 ### html
 [HTML5存储](https://github.com/xinyuejun/blog/wiki/HTML5%E5%AD%98%E5%82%A8)
 
