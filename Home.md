@@ -6,7 +6,7 @@
 * [排序算法](https://github.com/xinyuejun/blog/wiki/%E6%8E%92%E5%BA%8F%E7%AE%97%E6%B3%95)
 
 ### NODE
-* [node](https://github.com/xinyuejun/blog/wiki/node%E5%A4%84%E7%90%86)
+* [js 控制权限](https://github.com/xinyuejun/blog/wiki/js-%E6%8E%A7%E5%88%B6%E6%9D%83%E9%99%90)
 * [日期时区处理](https://github.com/xinyuejun/blog/wiki/%E5%89%8D%E7%AB%AF%E6%97%A5%E6%9C%9F%E5%92%8C%E6%97%B6%E5%8C%BA%E5%A4%84%E7%90%86)
 
 ### LINUX
