@@ -1,0 +1,2 @@
+* 通过链接传递base64编码后的参数时要用encodeURIComponent编码，再用decodeURIComponent解码，因base64编码可能会出现等于号，链接会将等号转成%3D，这样直接base64解码会出错
+* path-to-regexp
