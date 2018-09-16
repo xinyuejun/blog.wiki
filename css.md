@@ -21,7 +21,12 @@ IE 不包括 margin， W3C 不包括 padding， border， margin
 
 Block formatting context 块级格式化上下文
 
-
+**CSS 模糊底图 + 透明**
+```
+position: sticky;
+opacity: 0.8465;
+filter: saturate(124.56%) blur(3.07px);
+```
 
 
 
