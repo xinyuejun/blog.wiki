@@ -1,0 +1,1 @@
+* windows 安装 sharp 参考 https://github.com/lovell/sharp/issues/598   https://github.com/nodejs/node-gyp#installation
