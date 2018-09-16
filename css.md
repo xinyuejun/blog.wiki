@@ -6,11 +6,23 @@
 * grid 
 
 **css盒模型**
+
 margin  border  padding  content
 IE 不包括 margin， W3C 不包括 padding， border， margin
+
 **css3盒子模型**
-box-sizing: content-box， 采用标准模式解析计算
-box-sizing: border-box, 采用怪异模式解析计算
+
+* box-sizing: content-box， 采用标准模式解析计算
+* box-sizing: border-box, 采用怪异模式解析计算
+
 **JS获取盒子模型的高宽**
-* dom.style.width
-do
+
+**BFC**
+
+Block formatting context 块级格式化上下文
+
+
+
+
+
+
