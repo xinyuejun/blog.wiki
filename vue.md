@@ -35,4 +35,66 @@ Object.defineProperty(obj, 'msg', {
 * CommonJS    nodejs
 
 
+### 实现 Observer
+![observer](https://segmentfault.com/img/bVBQYu)
+
+1.实现 Observer 利用 Object.defineProperty()
+```
+let data = { a = 1 }
+observe(data)
+
+function observe(data) {
+  if( !data || typeof data !== 'object') {
+    return
+  }
+  Object.keys(data).forEach((key) => {
+    defineReactive(data, key, data[key];
+  })
+}
+
+function defineReactive(data, key, val) {
+  var dep = new Dep()
+  observe(val)
+  Object.defineProperty(data, key, {
+    enumerable: true,
+    configurable: false,
+    get () {
+      return val
+    },
+    set (newVal) {
+      val = newVal
+      dep.notify()
+    }
+}
+
+function Dep() {
+  this.subs = [];
+}
+
+Dep.prototype = {
+  addSub (sub) {
+    this.subs.push(sub)
+  },
+  notify () {
+    this.subs.sorEach((sub) => {
+      sub.update();
+    })
+  }
+}
+
+
+
+
+
+
+
+```
+
+
+
+
+
+
+
+
 
